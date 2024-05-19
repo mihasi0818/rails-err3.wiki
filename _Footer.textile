@@ -1,2 +1,3 @@
 #4. ストレージノードssh
+
 <pre><code>ssh -i ~/.ssh/id_sakura_ed izumo@[ローカルIP1]</code></pre>
