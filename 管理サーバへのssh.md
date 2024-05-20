@@ -18,15 +18,13 @@ chmod 600 ~/.ssh/id_sakura ~/.ssh/id_sakura_ed
 ### 3. 管理者ユーザとしてssh
 ```
 ssh -i ~/.ssh/id_sakura root@[ローカルIP1]
-***
-
-### 4. 管理者ユーザとしてssh
-```
-chmod 600 ~/.ssh/id_sakura ~/.ssh/id_sakura_ed
 ```
 ***
 
-
+### 4. ストレージとしてssh
+```
+ssh -i ~/.ssh/id_sakura_ed izumi@[ローカルIP1]
+```
 ※ローカルIP1は以下のスプレッドシートで確認
 
 https://docs.google.com/spreadsheets/d/1RzkTSuGEkggbtLW6cZdFrmbxjoyK0C0GgtJf8OvvdWA/edit#gid=459780047
