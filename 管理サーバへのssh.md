@@ -24,6 +24,8 @@ ssh -i ~/.ssh/id_sakura root@[ローカルIP1]
 ```
 chmod 600 ~/.ssh/id_sakura ~/.ssh/id_sakura_ed
 ```
+***
+
 
 ※ローカルIP1は以下のスプレッドシートで確認
 
