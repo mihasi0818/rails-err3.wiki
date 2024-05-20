@@ -19,6 +19,12 @@ chmod 600 ~/.ssh/id_sakura ~/.ssh/id_sakura_ed
 ```
 ssh -i ~/.ssh/id_sakura root@[ローカルIP1]
 ```
+***
+
+### 4. ストレージノードのssh
+```
+ssh -i ~/.ssh/id_sakura_ed izumo@[ローカルIP1]                           
+```
 
 ※ローカルIP1は以下のスプレッドシートで確認
 
