@@ -20,7 +20,7 @@ chmod 600 ~/.ssh/id_sakura ~/.ssh/id_sakura_ed
 ssh -i ~/.ssh/id_sakura root@[ローカルIP1]
 ***
 
-### 3. 管理者ユーザとしてssh
+### 4. 管理者ユーザとしてssh
 ```
 chmod 600 ~/.ssh/id_sakura ~/.ssh/id_sakura_ed
 ```
